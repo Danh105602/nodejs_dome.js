@@ -11,7 +11,7 @@ function calcAge(yearOfBith){
 }
 
 
-showInfo("Nguyen Van Jank", 17);
+showInfo("Nguyen Van Jank", 19);
 
 const year = 2005;
 console.log(`Năm sinh: ${year}, Tuổi: ${calcAge(year)}`)
